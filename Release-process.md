@@ -39,3 +39,4 @@ In practice, we do not use `sdist` directly, but copy the CI-generated release s
 * Push update to pgbarman.org, including post announcing release
 * [Request PGDG RPMs via redmine](https://redmine.postgresql.org/projects/pgrpms/issues/new)
 * Upload Debian package to PGDG APT repository
+* Upload packages to the EDB live repos at https://apt.enterprisedb.com and https://yum.enterprisedb.com
