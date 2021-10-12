@@ -9,6 +9,7 @@ intended for the Barman maintainers.
 * Write NEWS
 * Update AUTHORS, README.rst
 * Update Barman metadata in `setup.py`
+* Create a fresh build of the docs
 * Commit all the changes
 * Tag the version with `scripts/release.sh` (creates a `release/x.yy` tag)
 * Push the tagged version: `git push --tags origin master`
