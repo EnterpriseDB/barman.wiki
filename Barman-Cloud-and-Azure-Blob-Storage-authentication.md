@@ -66,3 +66,7 @@ The output should look something like this:
     20211118T132105     2021-11-18 13:21:14      000000020000000000000037
 
 There is less noise in the output than with the Active Directory user although it is still not satisfactory. On the bright side the latency issues experienced when using an Active Directory user did not manifest. Again, Barman can be patched in the future so that we specifically attempt to use `ManagedIdentityCredential` and in the meantime the `-q` flag can be used.
+
+## Wrapping up
+
+Active Directory authentication, either as a user or using a managed identity, works transparently in Barman Cloud as of the current release (2.16) though it is clearly not perfect. The next version of Barman should make better use of the expected credentials so that we are not just applying `DefaultAzureCredential`.
