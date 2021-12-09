@@ -69,4 +69,6 @@ There is less noise in the output than with the Active Directory user although i
 
 ## Wrapping up
 
-Active Directory authentication, either as a user or using a managed identity, works transparently in Barman Cloud as of the current release (2.15) though it is clearly not perfect. The next version of Barman should make better use of the expected credentials so that we are not just applying `DefaultAzureCredential`.
+Active Directory authentication, either as a user or using a managed identity, works transparently in Barman Cloud as of the current release (2.17) though it is clearly not perfect.
+
+A new option `--credential` has been merged in [issue 396](https://github.com/EnterpriseDB/barman/issues/396) which can be set to either `azure-cli` or `managed-identity` in order to use either the Azure CLI authentication or managed identity authentication respectively. This will be included in the 2.18 release of Barman.
